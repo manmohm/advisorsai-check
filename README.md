@@ -1,5 +1,7 @@
 # advisorsai-check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-manmohm-advisorsai-check-39501e7a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-manmohm-advisorsai-check-39501e7a)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/advisorsai-ai-en-services-html)
 [![AI page readiness](https://advisorsai.ai/badge/ai-readiness.svg)](https://advisorsai.ai/see.html)
 [![skills.sh](https://skills.sh/b/manmohm/advisorsai-check)](https://skills.sh/manmohm/advisorsai-check)
