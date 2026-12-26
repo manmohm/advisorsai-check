@@ -1,15 +1,16 @@
 # advisorsai-check
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/advisorsai-ai-en-services-html)
-[![AI page readiness](https://advisorsai.ai/badge/ai-readiness.svg)](https://advisorsai.ai/see.html)
 [![skills.sh](https://skills.sh/b/manmohm/advisorsai-check)](https://skills.sh/manmohm/advisorsai-check)
 
 **Does a public page expose the declared machine-readable basics that answer engines can use?**
 
 One command. No API key, no account, no signup.
 
-**One click inside your agent** (GitHub strips `cursor://` links — use the live buttons):
-[https://advisorsai.ai/see.html](https://advisorsai.ai/see.html)
+**In your browser, nothing to install:** paste one page address here:
+[https://advisorsai.ai/en-readiness-sheet.html](https://advisorsai.ai/en-readiness-sheet.html?utm_source=github&utm_medium=social&utm_campaign=free_check)
+
+**Inside your agent:**
 
 ```bash
 npx skills add manmohm/advisorsai-check
@@ -18,9 +19,6 @@ npx skills add manmohm/advisorsai-check
 ```text
 /plugin marketplace add manmohm/advisorsai-check
 ```
-
-Share a measured page (SSL Labs pattern):
-[https://advisorsai.ai/see.html?url=https://example.com](https://advisorsai.ai/see.html?url=https://example.com)
 
 ```bash
 # one-off, nothing left behind (needs pipx: python -m pip install pipx)
@@ -124,12 +122,6 @@ Coding agents that follow the [Agent Skills](https://agentskills.io) format can 
 [`SKILL.md`](SKILL.md) at the repo root (GitHub topic `ai-skill`) or
 [`skills/ai-site-readiness/SKILL.md`](skills/ai-site-readiness/SKILL.md): they teach
 the agent to run this check, read only observed evidence, and never claim rankings.
-
-Embed the live checker on another README:
-
-```markdown
-[![AI page readiness](https://advisorsai.ai/badge/ai-readiness.svg)](https://advisorsai.ai/see.html)
-```
 
 ## What it checks
 
