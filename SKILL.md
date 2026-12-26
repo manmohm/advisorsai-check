@@ -28,8 +28,8 @@ llms.txt on a public page.
 
 ## Run the check (pick one)
 
-1. **One-click install** (live buttons; GitHub strips `cursor://` links):
-   https://advisorsai.ai/see.html
+1. **In a browser, nothing to install:** paste one page address at
+   https://advisorsai.ai/en-readiness-sheet.html
 
 2. **Agent Skills CLI:**
 
@@ -38,9 +38,6 @@ llms.txt on a public page.
    ```
 
    Claude Code: `/plugin marketplace add manmohm/advisorsai-check`
-
-   Shareable result:
-   `https://advisorsai.ai/see.html?url=https://example.com`
 
 3. **CLI, no API key** (Python 3.10+):
 
