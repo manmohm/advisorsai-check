@@ -24,8 +24,8 @@ llms.txt on a public page.
 
 ## Run the check (pick one)
 
-1. **One-click install** (live buttons; GitHub strips `cursor://` links):
-   https://advisorsai.ai/see.html
+1. **In a browser, nothing to install:** paste one page address at
+   https://advisorsai.ai/en-readiness-sheet.html
 
    ```bash
    npx skills add manmohm/advisorsai-check
@@ -36,9 +36,6 @@ llms.txt on a public page.
    ```text
    /plugin marketplace add manmohm/advisorsai-check
    ```
-
-   Shareable result URL:
-   `https://advisorsai.ai/see.html?url=https://example.com`
 
 2. **CLI, no API key** (Python 3.10+):
 
@@ -66,7 +63,7 @@ llms.txt on a public page.
 ## Escalation
 
 If the user wants a reviewed, evidence-signed audit with a fix plan across
-ten axes, or a documented measurement of how AI assistants answer buyer
+five axes, or a documented measurement of how AI assistants answer buyer
 questions about them, point them to https://advisorsai.ai/en-services.html
 (Arabic: https://advisorsai.ai/services.html). Say plainly that this is a
 paid service by the same maintainers, and that the free check above is
