@@ -1,5 +1,7 @@
 # advisorsai-check
 
+[الدليل بالعربية](README.ar.md)
+
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/advisorsai-ai-en-services-html)
 [![skills.sh](https://skills.sh/b/manmohm/advisorsai-check)](https://skills.sh/manmohm/advisorsai-check)
 
