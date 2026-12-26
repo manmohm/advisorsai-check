@@ -284,4 +284,19 @@ in front of you.
 The paid part is the part this tool refuses to guess at — what assistants
 actually say about you, with the captures to prove it, and what to change.
 
+### Want the work done, not just the check?
+
+- **[First Audit, US$135](https://advisorsai.ai/en/services/store-audit.html?utm_source=github&utm_medium=social&utm_campaign=first_audit)**:
+  assesses your public pages against a 30-point methodology, with evidence, what
+  was and wasn't checked, and an impact–effort fix plan. One-time, no passwords.
+  Target: 5 business days after scope approval and payment.
+- **[AI answers snapshot, US$180](https://advisorsai.ai/en/services/ai-visibility.html?utm_source=github&utm_medium=social&utm_campaign=ai_visibility)**:
+  8–12 approved buying questions in one language (Arabic or English), a documented
+  answer per question on ChatGPT, Gemini and Perplexity, and a remedy pack you can
+  implement. No guaranteed future mentions.
+- **[AI Agent Build, from US$500 per unit](https://advisorsai.ai/en/services/agent-team.html?utm_source=github&utm_medium=social&utm_campaign=agent_build)**:
+  a kit for 1–5 named tasks, checked for scope and permissions, running on your
+  computer. Approve the written scope and price before payment; AI provider usage
+  is billed separately on your account.
+
 MIT licensed. Issues and pull requests welcome.
