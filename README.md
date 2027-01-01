@@ -12,6 +12,11 @@ One command. No API key, no account, no signup.
 **In your browser, nothing to install:** paste one page address here:
 [https://advisorsai.ai/en-readiness-sheet.html](https://advisorsai.ai/en-readiness-sheet.html?utm_source=github&utm_medium=social&utm_campaign=free_check)
 
+**After the technical check, try two free exercises**
+
+- [Read the page as a buyer](https://advisorsai-buyer-questions.manmohm.chatgpt.site/?lang=en). Can someone tell what they’ll pay and what they’ll receive? Answer six questions and download a brief for your team.
+- [Check whether AI answers mention your brand](https://advisorsai-buyer-questions.manmohm.chatgpt.site/mentions.html?lang=en). Ask a buyer’s question without naming your company, then paste public answers to compare mentions. Use the four-week plan to track what changes.
+
 **Inside your agent:**
 
 ```bash
